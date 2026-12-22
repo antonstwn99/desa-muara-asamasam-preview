@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Lambang Desa Muara Asam-Asam">
+  <!-- Perisai luar tegas Deep Coastal Teal -->
+  <path
+    d="M64 6L16 21V61C16 92 36.8 114.2 64 122C91.2 114.2 112 92 112 61V21L64 6Z"
+    fill="#0F4C5C"
+  />
+  <!-- Bingkai dalam tegas agar tajam di ukuran 28-32px -->
+  <path
+    d="M64 14L24 26.5V60.5C24 86.5 41.2 105.6 64 112.8C86.8 105.6 104 86.5 104 60.5V26.5L64 14Z"
+    stroke="#FAF9F6"
+    stroke-opacity="0.65"
+    stroke-width="3.5"
+  />
+  <!-- Lengkungan mahkota Terracotta tegas -->
+  <path
+    d="M36 33L64 23.5L92 33"
+    stroke="#E08444"
+    stroke-width="5.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Matahari pesisir terang & tebal -->
+  <circle cx="64" cy="49" r="14.5" fill="#E08444" />
+  <!-- Gelombang muara laut 2 lapis kontras tinggi -->
+  <path
+    d="M25 71C36 63.5 49 63.5 60 71C71 78.5 84 78.5 95 71C98.5 68.5 101 67.8 103 68.2V80.5C95 78.5 87 80.5 79 84.5C68 90 56 90 45 84.5C37 80.5 30.5 80 25 82.5V71Z"
+    fill="#33909B"
+  />
+  <path
+    d="M28.5 86C39 80.5 50 81.5 60 87C70 92.5 81 92.5 91 87C94.5 85 97.5 84 99.5 84.5C95.5 94 88 101.6 78.5 106.4C71.8 103.2 66.8 103 64 104C61.2 103 56.2 103.2 49.5 106.4C40 101.6 32.5 94 28.5 86Z"
+    fill="#FAF9F6"
+  />
+</svg>
