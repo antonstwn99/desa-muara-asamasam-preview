@@ -1,1 +1,0 @@
-import{j as e,i as a}from"./index-DcWYcV2x.js";function i({children:r,fadeFrom:t="from-[#FAF9F6]",className:n}){return e.jsxs("div",{className:a("relative min-w-0",n),children:[r,e.jsx("div",{"aria-hidden":"true",className:a("pointer-events-none absolute inset-y-0 -right-5 z-10 w-14 bg-gradient-to-l via-transparent to-transparent sm:hidden",t)})]})}export{i as S};
